@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ism Familiya — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">&lt;DevPortfolio /&gt;</a>
+        <ul class="nav-links">
+          <li><a href="#about">Men haqimda</a></li>
+          <li><a href="#projects">Loyihalar</a></li>
+          <li><a href="#contact">Bog'lanish</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Ochiq loyihalarga tayyor</span>
+        <h1>Salom, Asrorov Foziljon.<br />Frontent development</h1>
+        <p>
+          Foydalanuvchiga qulay, tezkor va moslashuvchan veb-saytlar hamda ilovalar ishlab chiqaman.
+          Quyida ko'nikmalarim va bajargan loyihalarim bilan tanishishingiz mumkin.
+        </p>
+        <div class="btn-group">
+          <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
+          <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>Ko'nikmalar</h2>
+        <div class="skills-grid">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3 / Flexbox / Grid</span>
+          <span class="skill-tag">JavaScript (ES6+)</span>
+          <span class="skill-tag">Git &amp; GitHub</span>
+          <span class="skill-tag">Responsive Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>Loyihalar</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <div>
+              <h3>Vazifalar menejeri</h3>
+              <p>Kundalik ishlarni qo'shish, belgilash va filtrlash imkoniga ega sodda veb-ilova.</p>
+            </div>
+            <div class="card-footer">
+              <span>HTML · CSS · JS</span>
+              <a href="#contact">Batafsil →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3>Ob-havo ilovasi</h3>
+              <p>Shahar bo'yicha harorat va ob-havo ma'lumotlarini toza interfeysda ko'rsatuvchi sahifa.</p>
+            </div>
+            <div class="card-footer">
+              <span>API · JavaScript</span>
+              <a href="#contact">Batafsil →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3>Landing sahifa</h3>
+              <p>Mobil va kompyuter ekranlariga moslangan zamonaviy taqdimot sahifasi.</p>
+            </div>
+            <div class="card-footer">
+              <span>HTML · CSS</span>
+              <a href="#contact">Batafsil →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <h2>Bog'lanish</h2>
+          <p class="contact-subtitle">Hamkorlik yoki savollar bo'yicha xabar qoldiring.</p>
+          <form id="contact-form">
+            <input type="text" id="name" placeholder="Ismingiz" required />
+            <input type="email" id="email" placeholder="Email manzilingiz" required />
+            <textarea id="message" rows="4" placeholder="Xabaringiz..." required></textarea>
+            <button type="submit" class="btn btn-primary">Xabar yuborish</button>
+            <p id="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <script src="js.js"></script>
+</body>
+</html>
